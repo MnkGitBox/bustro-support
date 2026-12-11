@@ -496,6 +496,7 @@
                     <li>If your location was found while indoors, step outside or wait a moment for a fresh GPS fix</li>
                 </ul>
                 <p>If the location button on the map shows a crossed-out arrow, tap it. Bustro explains why location is off and, if you turned it off, takes you to Settings. If Screen Time or device management restricts location, it has to be changed there.</p>
+                <p><strong>If Bustro can't find your location:</strong> Home keeps the stops already on screen and shows <strong>"Couldn't update your location"</strong>. If nothing is on screen yet, Bustro uses your last location when it's recent and tells you how old it is, with a <strong>Location Not Updated</strong> card once it's more than a few minutes old. If it's older than an hour, Home shows stops around Orchard Road with a <strong>Location Unavailable</strong> card. Tap <strong>Try Again</strong>, or <strong>Search Places</strong> to choose a spot yourself. Home also tries again every minute.</p>
                 <p>Note: your location is processed on your device to show nearby stops and walking distances. It is never sent to our servers.</p>
                     </div></div></div>
                 </div>
@@ -508,7 +509,7 @@
                     <li>Under "Nearby Stops", pick a <strong>Search Radius</strong> from 100 m to 1,000 m (default 300 m)</li>
                     <li>Changes apply immediately to the nearby list and the map</li>
                 </ol>
-                <p><strong>Tip:</strong> The same panel also has favourite-stop options: "Show in Home Sheet" and "Auto-select Nearby Favourite", which picks whichever favourite stop is closest to you as you move.</p>
+                <p><strong>Tip:</strong> The same panel has <strong>Favourite Stops > Display Style</strong>, which sets how your saved stops appear on Home. See "How do I show a favourite stop only when I'm near it?"</p>
                     </div></div></div>
                 </div>
                 <div class="qa">
@@ -532,7 +533,8 @@
                     <li>Search has three segments: <strong>Places</strong>, <strong>Stops</strong>, and <strong>Services</strong>. The one you used last opens next time</li>
                     <li>If what you typed looks like a stop code or a bus service number, Bustro offers to switch to the right segment</li>
                 </ul>
-                <p>Place search needs an internet connection, because results come from OneMap, the Singapore Land Authority's map service. See our <a href="privacy.html">Privacy Policy</a> for what is sent.</p>
+                <p>Places shows three kinds of results in one list: <strong>MRT and LRT stations and bus stops</strong>, which appear straight away, even offline; <strong>shops, food, attractions and hotels</strong> from Apple Maps; and <strong>buildings and addresses</strong> from OneMap, the Singapore Land Authority's map service. Each result shows what kind of place it is and how far away it is, and stations show their line colours.</p>
+                <p>Apple Maps and OneMap results need an internet connection. See our <a href="privacy.html">Privacy Policy</a> for what is sent.</p>
                     </div></div></div>
                 </div>
                 <div class="qa">
@@ -552,6 +554,18 @@
                     <li><strong>Swipe</strong> a history entry to remove it, or tap <strong>"Clear All"</strong> to clear that segment's history in one go</li>
                 </ul>
                 <p>Search history is stored only on your device and is not synced via iCloud. Places found by postal code are not added to it.</p>
+                    </div></div></div>
+                </div>
+                <div class="qa">
+                    <button class="qa-q" type="button" aria-expanded="false"><span>Why does the same bus appear twice at my stop?</span><svg class="chev" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 7.5 10 13l5.5-5.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                    <div class="qa-a"><div class="qa-a-inner"><div class="qa-body">
+<p>Some services stop at the same bus stop twice on one trip: once on the way out and again on the way back, like 983 in Choa Chu Kang. Bustro shows each visit as its own row, labelled <strong>1st visit</strong> or <strong>2nd visit</strong>, with its own arrival times, timetable and route.</p>
+                <ul>
+                    <li>Check the destination on each row to pick the bus going your way</li>
+                    <li>You can pin, track, or set an Alight Reminder for just the visit you need</li>
+                    <li>Favourite and nearby cards on Home split the same way</li>
+                </ul>
+                <p>Services that stop once look and work as before. Services you pinned before 26.3.1 stay pinned for every visit.</p>
                     </div></div></div>
                 </div>
                 <div class="qa">
@@ -736,6 +750,18 @@
                     </div></div></div>
                 </div>
                 <div class="qa">
+                    <button class="qa-q" type="button" aria-expanded="false"><span>How do I show a favourite stop only when I'm near it?</span><svg class="chev" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 7.5 10 13l5.5-5.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                    <div class="qa-a"><div class="qa-a-inner"><div class="qa-body">
+<p>Open <strong>Menu > Bus Stops</strong> and, under Favourite Stops, set <strong>Display Style</strong> to <strong>Nearby Only</strong>.</p>
+                <ul>
+                    <li>When a saved stop is within your search radius, Home shows its live arrivals card</li>
+                    <li>The rest of the time, Home shows no favourites section, so the list starts with the stops near you</li>
+                    <li>If no card can show, your saved stops still appear in the nearby list as ordinary rows</li>
+                </ul>
+                <p>The other styles are <strong>Auto</strong>, <strong>Always Detailed</strong>, <strong>Always List</strong> and <strong>Hidden</strong>. Auto, Nearby Only and Always Detailed use your location.</p>
+                    </div></div></div>
+                </div>
+                <div class="qa">
                     <button class="qa-q" type="button" aria-expanded="false"><span>How does iCloud sync work?</span><svg class="chev" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 7.5 10 13l5.5-5.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
                     <div class="qa-a"><div class="qa-a-inner"><div class="qa-body">
 <p><strong>Automatic sync:</strong> your favourite stops (including custom names, colours, and icons), pinned services, and saved journeys sync across all your Apple devices through your private iCloud.</p>
@@ -782,6 +808,7 @@
                     <li>Pinned services show their buses on the map. Use each service's <strong>"Show on Map"</strong> toggle to control which ones are drawn</li>
                 </ol>
                 <p>Live tracking for pinned arrivals starts automatically when you open a stop's details. You can turn this off with <strong>Menu > Settings > Bus Arrivals > Auto-Track Bus Arrivals</strong>.</p>
+                <p>Between LTA updates, each bus moves smoothly along the road instead of jumping, and stays a little behind the real bus so it never runs ahead. With Reduce Motion on, it moves every few seconds without animation, and in Low Power Mode it moves only when new data arrives.</p>
                 <p><strong>Why pinned services only?</strong> Streaming every service at a busy interchange would clutter the map, so pinning keeps it focused on the routes you actually take.</p>
                     </div></div></div>
                 </div>
@@ -904,7 +931,7 @@
                 <div class="qa">
                     <button class="qa-q" type="button" aria-expanded="false"><span>What languages does Bustro support?</span><svg class="chev" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 7.5 10 13l5.5-5.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
                     <div class="qa-a"><div class="qa-a-inner"><div class="qa-body">
-<p>Bustro 26.3.0 is fully localised in <strong>English, Malay (Bahasa Melayu), Tamil (தமிழ்), and Simplified Chinese (简体中文)</strong>.</p>
+<p>Bustro 26.3.1 is fully localised in <strong>English, Malay (Bahasa Melayu), Tamil (தமிழ்), and Simplified Chinese (简体中文)</strong>.</p>
                 <p><strong>To change language:</strong></p>
                 <ol>
                     <li>Open <strong>Menu > Settings > Change Language</strong></li>
@@ -1079,7 +1106,8 @@
                     <li><strong>LTA DataMall:</strong> real-time arrivals, bus stops, services, and routes</li>
                     <li><strong>BusRouter SG:</strong> bus route geometry drawn on the map</li>
                     <li><strong>data.gov.sg:</strong> weather, rainfall, lightning, air quality, and temperature</li>
-                    <li><strong>OneMap (Singapore Land Authority):</strong> place search</li>
+                    <li><strong>OneMap (Singapore Land Authority):</strong> place search for buildings and addresses</li>
+                    <li><strong>Apple Maps:</strong> place search for shops, food, attractions and hotels</li>
                 </ul>
                 <p><strong>Coverage:</strong> 5,000+ bus stops and 400+ bus services across Singapore, with real-time arrival data.</p>
                     </div></div></div>
@@ -1132,7 +1160,7 @@
             <a href="privacy.html">Privacy Policy</a>
             <a href="terms.html">Terms &amp; Conditions</a>
         </div>
-        <p class="fineprint">Updated for Bustro 26.3.0 · November 2026</p>
+        <p class="fineprint">Updated for Bustro 26.3.1 · December 2026</p>
         <p class="fineprint">© 2026 Bustro App. Made for Singapore commuters.</p>
     </footer>
 
