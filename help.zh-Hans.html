@@ -496,6 +496,7 @@
                     <li>如果定位是在室内获取的，请到室外或稍等片刻以获得新的 GPS 定位</li>
                 </ul>
                 <p>如果地图上的定位按钮显示为带斜线的箭头，请点按它。Bustro 会说明定位为何关闭；如果是您自己关闭的，它会带您前往设置。如果定位受到屏幕使用时间或设备管理的限制，则需要在那里更改。</p>
+                <p><strong>如果 Bustro 无法获取你的位置：</strong>主页会保留屏幕上已有的站点，并显示<strong>“无法更新你的位置”</strong>。如果屏幕上还没有内容，Bustro 会在你上次的位置仍较新时使用它，并告诉你那是多久以前的位置；超过几分钟后会显示<strong>位置未更新</strong>卡片。如果超过一小时，主页会显示乌节路附近的站点，并附上<strong>位置不可用</strong>卡片。点按<strong>重试</strong>，或点按<strong>搜索地点</strong>自行选择位置。主页也会每分钟自动重试。</p>
                 <p>注意：您的位置仅在设备上处理，用于显示附近站点和步行距离，绝不会发送到我们的服务器。</p>
                     </div></div></div>
                 </div>
@@ -508,7 +509,7 @@
                     <li>在"附近站点"下选择<strong>搜索半径</strong>，范围为 100 米至 1,000 米（默认 300 米）</li>
                     <li>更改会立即应用到附近站点列表和地图</li>
                 </ol>
-                <p><strong>提示：</strong>同一面板中还有收藏站点相关选项："在主页显示"和"自动选择附近收藏站点"（在您移动时自动选中离您最近的收藏站点）。</p>
+                <p><strong>提示：</strong>同一面板中还有<strong>收藏站点 > 显示样式</strong>，用于设置已保存站点在主页上的显示方式。请参阅“如何只在我靠近时显示收藏站点？”</p>
                     </div></div></div>
                 </div>
                 <div class="qa">
@@ -532,7 +533,8 @@
                     <li>搜索分为三个分类：<strong>地点</strong>、<strong>站点</strong>和<strong>服务</strong>。下次会打开你上次使用的分类</li>
                     <li>如果你输入的内容像是站点编号或巴士服务号，Bustro 会提示你切换到合适的分类</li>
                 </ul>
-                <p>地点搜索需要网络连接，因为结果来自新加坡土地管理局的地图服务 OneMap。有关发送了哪些信息，请参阅我们的<a href="privacy.html">隐私政策</a>。</p>
+                <p>地点会在同一个列表中显示三类结果：<strong>地铁和轻轨站以及巴士站</strong>，即使离线也会立即出现；来自 Apple 地图的<strong>商店、餐饮、景点和酒店</strong>；以及来自新加坡土地管理局地图服务 OneMap 的<strong>建筑和地址</strong>。每个结果都会显示地点类型和距离，车站还会显示所属线路的颜色。</p>
+                <p>Apple 地图和 OneMap 的结果需要网络连接。有关发送了哪些信息，请参阅我们的<a href="privacy.html">隐私政策</a>。</p>
                     </div></div></div>
                 </div>
                 <div class="qa">
@@ -552,6 +554,18 @@
                     <li><strong>滑动</strong>可移除某条历史记录，或点按<strong>"全部清除"</strong>一次清空该分类的历史</li>
                 </ul>
                 <p>搜索历史只保存在你的设备上，不会通过 iCloud 同步。通过邮政编码找到的地点不会加入历史记录。</p>
+                    </div></div></div>
+                </div>
+                <div class="qa">
+                    <button class="qa-q" type="button" aria-expanded="false"><span>为什么同一路巴士在我的车站出现两次？</span><svg class="chev" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 7.5 10 13l5.5-5.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                    <div class="qa-a"><div class="qa-a-inner"><div class="qa-body">
+<p>有些巴士服务在一次行程中会在同一个巴士站停两次：去程一次，回程再一次，例如蔡厝港的 983。Bustro 会把每次停靠分成单独的一行，标注<strong>第1次停靠</strong>或<strong>第2次停靠</strong>，并各有自己的到站时间、时刻表和路线。</p>
+                <ul>
+                    <li>查看每一行的目的地，选择开往你要去方向的巴士</li>
+                    <li>你可以只为需要的那一次停靠固定、跟踪或设置下车提醒</li>
+                    <li>主页上的收藏和附近卡片也会以同样的方式分开</li>
+                </ul>
+                <p>只停一次的服务外观和用法与以前相同。在 26.3.1 之前固定的服务，每次停靠都会保持固定。</p>
                     </div></div></div>
                 </div>
                 <div class="qa">
@@ -736,6 +750,18 @@
                     </div></div></div>
                 </div>
                 <div class="qa">
+                    <button class="qa-q" type="button" aria-expanded="false"><span>如何只在我靠近时显示收藏站点？</span><svg class="chev" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 7.5 10 13l5.5-5.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                    <div class="qa-a"><div class="qa-a-inner"><div class="qa-body">
+<p>打开<strong>菜单 > 巴士站</strong>，在“收藏站点”下将<strong>显示样式</strong>设为<strong>仅限附近</strong>。</p>
+                <ul>
+                    <li>当已保存的站点在你的搜索半径内时，主页会显示它的实时到站卡片</li>
+                    <li>其余时候，主页不显示收藏区域，列表直接从你附近的站点开始</li>
+                    <li>如果没有卡片可以显示，你保存的站点仍会以普通行的形式出现在附近列表中</li>
+                </ul>
+                <p>其他样式包括<strong>自动</strong>、<strong>始终详细</strong>、<strong>始终列表</strong>和<strong>隐藏</strong>。自动、仅限附近和始终详细会使用你的位置。</p>
+                    </div></div></div>
+                </div>
+                <div class="qa">
                     <button class="qa-q" type="button" aria-expanded="false"><span>iCloud 同步如何工作？</span><svg class="chev" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 7.5 10 13l5.5-5.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
                     <div class="qa-a"><div class="qa-a-inner"><div class="qa-body">
 <p><strong>自动同步：</strong>您的收藏站点（包括自定义名称、颜色和图标）、固定的服务以及已保存的行程，都会通过您的个人 iCloud 在所有 Apple 设备间同步。</p>
@@ -782,6 +808,7 @@
                     <li>已固定的服务会在地图上显示其巴士，使用每项服务的<strong>"在地图显示"</strong>开关控制显示哪些</li>
                 </ol>
                 <p>打开站点详情时，已固定到站的实时跟踪会自动开始。您可以在<strong>菜单 > 设置 > 巴士到站 > 自动跟踪巴士到站</strong>中关闭此功能。</p>
+                <p>在两次 LTA 更新之间，每辆巴士会沿着道路平稳移动，而不是跳来跳去，并会稍微落后于实际巴士，因此不会跑到它前面。开启“减弱动态效果”时，巴士每隔几秒移动一次，没有动画；在低电量模式下，只有收到新数据时才会移动。</p>
                 <p><strong>为什么只显示固定的服务？</strong>在繁忙的转换站显示所有服务会让地图杂乱不堪，固定功能让地图专注于您真正乘坐的路线。</p>
                     </div></div></div>
                 </div>
@@ -904,7 +931,7 @@
                 <div class="qa">
                     <button class="qa-q" type="button" aria-expanded="false"><span>Bustro 支持哪些语言？</span><svg class="chev" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 7.5 10 13l5.5-5.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
                     <div class="qa-a"><div class="qa-a-inner"><div class="qa-body">
-<p>Bustro 26.3.0 已完整本地化为<strong>英文、马来文（Bahasa Melayu）、泰米尔文（தமிழ்）和简体中文</strong>。</p>
+<p>Bustro 26.3.1 已完整本地化为<strong>英文、马来文（Bahasa Melayu）、泰米尔文（தமிழ்）和简体中文</strong>。</p>
                 <p><strong>更改语言：</strong></p>
                 <ol>
                     <li>打开<strong>菜单 > 设置 > 更改语言</strong></li>
@@ -1079,7 +1106,8 @@
                     <li><strong>LTA DataMall：</strong>实时到站、巴士站、服务和路线</li>
                     <li><strong>BusRouter SG：</strong>地图上绘制的巴士路线几何数据</li>
                     <li><strong>data.gov.sg：</strong>天气、降雨、闪电、空气质量和气温</li>
-                    <li><strong>OneMap（新加坡土地管理局）：</strong>地点搜索</li>
+                    <li><strong>OneMap（新加坡土地管理局）：</strong>建筑和地址的地点搜索</li>
+                    <li><strong>Apple 地图：</strong>商店、餐饮、景点和酒店的地点搜索</li>
                 </ul>
                 <p><strong>覆盖范围：</strong>新加坡全岛 5,000 多个巴士站和 400 多条巴士服务，均提供实时到站数据。</p>
                     </div></div></div>
@@ -1132,7 +1160,7 @@
             <a href="privacy.html">隐私政策</a>
             <a href="terms.html">条款与条件</a>
         </div>
-        <p class="fineprint">为 Bustro 26.3.0 更新 · 2026 年 11 月</p>
+        <p class="fineprint">为 Bustro 26.3.1 更新 · 2026 年 12 月</p>
         <p class="fineprint">© 2026 Bustro App. 为新加坡通勤者而造。</p>
     </footer>
 
