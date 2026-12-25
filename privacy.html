@@ -512,8 +512,8 @@ footer.foot a:hover .arrow{transform:translateX(3px);}
   </div>
   <h1>Privacy Policy</h1>
   <div class="meta-strip">
-    <span class="chip"><span class="label">Updated</span>12 December 2026</span>
-    <span class="chip neutral"><span class="label">Effective</span>12 December 2026</span>
+    <span class="chip"><span class="label">Updated</span>26 December 2026</span>
+    <span class="chip neutral"><span class="label">Effective</span>From version 26.4.0</span>
     <span class="chip brand">Singapore · PDPA</span>
   </div>
   <div class="rule"></div>
@@ -541,7 +541,7 @@ footer.foot a:hover .arrow{transform:translateX(3px);}
 <main class="doc">
 
 <div class="summary">
-<p><strong>Plain summary:</strong> Bustro is a free, ad-free public-transit app for Singapore. We use your location on your device to show nearby bus stops; we do not send it to our servers. We generate a random device ID (not linked to your name or Apple ID) so that, if you choose to post in the Commute Feed or subscribe to traffic alerts, we can route notifications and let you delete your own posts. We use Firebase for crash reports, app-usage analytics, push delivery, and storing Commute Feed posts. If you set an Alight Reminder or track a bus arrival, we briefly store a push token together with the stop and bus service involved so our server can update the live countdown on your Lock Screen; that record is deleted when the activity ends. If you schedule Track Arrival to start on its own, we keep a copy of each schedule (stop, service, time, days and alert times) and a Live Activity start token until you delete the schedule. When you search for a place by name, the text you type is sent to Apple Maps and, through our server, to OneMap, the Singapore Land Authority's map service, to find it. We do not show ads, sell data, or track you across other apps.</p>
+<p><strong>Plain summary:</strong> Bustro is a free, ad-free public-transit app for Singapore. We use your location on your device to show nearby bus stops. It leaves your device only when a feature needs it to work: when you ask for Directions or run a trip, your starting point and destination are sent through our server to OneMap, the Singapore Land Authority's map service, to find the route (§1.14). We generate a random device ID (not linked to your name or Apple ID) so that, if you choose to post in the Commute Feed or subscribe to traffic alerts, we can route notifications and let you delete your own posts. We use Firebase for crash reports, app-usage analytics, push delivery, and storing Commute Feed posts. If you set an Alight Reminder or track a bus arrival, we briefly store a push token together with the stop and bus service involved so our server can update the live countdown on your Lock Screen; that record is deleted when the activity ends. If you schedule Track Arrival to start on its own, we keep a copy of each schedule (stop, service, time, days and alert times) and a Live Activity start token until you delete the schedule. When you search for a place by name, the text you type is sent to Apple Maps and, through our server, to OneMap, the Singapore Land Authority's map service, to find it. We do not show ads, sell data, or track you across other apps.</p>
 </div>
 
 <p>This Privacy Policy explains what data Bustro collects, why we collect it, where it goes, how long we keep it, and the rights you have. It applies to the Bustro iOS application, the Bustro Home/Lock Screen widget, and any related online services we provide (collectively, the &quot;<strong>App</strong>&quot;). The App is operated by the Bustro team (&quot;<strong>we</strong>&quot;, &quot;<strong>us</strong>&quot;, &quot;<strong>our</strong>&quot;), based in Singapore.</p>
@@ -556,10 +556,10 @@ footer.foot a:hover .arrow{transform:translateX(3px);}
 <h3><span class="sub">1.1</span>Location</h3>
 <table class="defs">
 <tbody>
-<tr><th scope="row">What</th><td>Your device's coarse and precise location, while the App, its widget, or the Apple Watch app is in use; and, only while an Alight Reminder is active, in the background during your ride.</td></tr>
-<tr><th scope="row">Why</th><td>To show bus stops near you, calculate walking distances, select the closest favourite stop for the Home/Lock Screen widget and the Apple Watch app, and, if you set an Alight Reminder, follow your ride so we can alert you before your stop.</td></tr>
-<tr><th scope="row">When</th><td>With the <em>When In Use</em> permission, only when you have the App open or the widget on screen. The Alight Reminder feature additionally offers the <em>Always</em> permission: if you grant it, background location runs <strong>only while a reminder is active</strong> (most intensively during the final approach to your stop) and stops as soon as the ride ends. If you decline <em>Always</em>, Alight Reminder still works with the App kept open. No other feature uses background location.</td></tr>
-<tr><th scope="row">Storage</th><td>On your device only. All ride-progress calculation for Alight Reminder happens on-device. We never transmit your location to our servers, to Singapore LTA, to data.gov.sg, to Apple, or to any other third party.</td></tr>
+<tr><th scope="row">What</th><td>Your device's coarse and precise location, while the App, its widget, or the Apple Watch app is in use; and, only while an Alight Reminder or a trip you started is running, in the background during your journey.</td></tr>
+<tr><th scope="row">Why</th><td>To show bus stops near you, calculate walking distances, select the closest favourite stop for the Home/Lock Screen widget and the Apple Watch app, choose the weather for your area, find routes from where you are when you ask for Directions (§1.14), and, if you set an Alight Reminder or start a trip, follow your journey so we can alert you before your stop.</td></tr>
+<tr><th scope="row">When</th><td>With the <em>When In Use</em> permission, when you have the App open or the widget on screen, and while a trip you started is running, including after you switch apps or lock your phone. Alight Reminder and Start Trip additionally offer the <em>Always</em> permission, which lets a reminder work in the background and lets a trip continue if iOS closes the App. Background location runs <strong>only while a reminder or a trip is running</strong> and stops as soon as it ends. If you decline <em>Always</em>, Alight Reminder works only with the App kept open. No other feature uses background location.</td></tr>
+<tr><th scope="row">Storage</th><td>On your device. Your progress along a ride or trip is worked out on your device, and we keep no record of where you have been in our database. Your location is sent off your device only in these cases: (a) when you search for Directions or run a trip, as described in §1.14; (b) when an Alight Reminder draws the walk to your boarding stop, to Apple Maps; and (c) when you appear to be outside Singapore, to Apple's geocoding service to check which country you are in. We never send your location to Singapore LTA, to data.gov.sg, or to advertisers.</td></tr>
 <tr><th scope="row">Control</th><td>iOS Settings → Privacy &amp; Security → Location Services → Bustro. The App remains functional without location, with reduced features.</td></tr>
 </tbody>
 </table>
@@ -568,9 +568,9 @@ footer.foot a:hover .arrow{transform:translateX(3px);}
 <table class="defs">
 <tbody>
 <tr><th scope="row">What</th><td>A randomly-generated UUID created on your device the first time you open the App.</td></tr>
-<tr><th scope="row">Why</th><td>To attribute Commute Feed posts and reactions you submit, to route push notifications to your device (including Live Activity updates for Alight Reminder and arrival tracking, §1.6), to let you edit or delete your own Commute Feed submissions, and to apply a fair-use limit to place searches (§1.10).</td></tr>
+<tr><th scope="row">Why</th><td>To attribute Commute Feed posts and reactions you submit, to route push notifications to your device (including Live Activity updates for Alight Reminder and arrival tracking, §1.6), to let you edit or delete your own Commute Feed submissions, and to apply a fair-use limit to place searches (§1.10) and route searches (§1.14).</td></tr>
 <tr><th scope="row">Linked to your identity?</th><td>No. The UUID is not linked to your name, email, Apple ID, phone number, or any other identifying information. Under Singapore's PDPA it is treated as <strong>pseudonymous personal data</strong>.</td></tr>
-<tr><th scope="row">Storage</th><td>Locally in app preferences (<code>UserDefaults</code>), and on Google's Firebase Firestore servers when accompanying a Commute Feed submission, reaction, or push-notification subscription, with any Track Arrival schedules (§1.13), and briefly as an hourly place-search counter (§1.10).</td></tr>
+<tr><th scope="row">Storage</th><td>Locally in app preferences (<code>UserDefaults</code>), and on Google's Firebase Firestore servers when accompanying a Commute Feed submission, reaction, or push-notification subscription, with any Track Arrival schedules (§1.13), and briefly as hourly place-search and route-search counters (§1.10, §1.14).</td></tr>
 <tr><th scope="row">Reset</th><td>Reinstalling the App generates a new UUID and disconnects you from prior submissions. A future App update will add an in-app <em>Reset Device Identity</em> control.</td></tr>
 </tbody>
 </table>
@@ -634,7 +634,7 @@ footer.foot a:hover .arrow{transform:translateX(3px);}
 <tbody>
 <tr><th scope="row">What</th><td>Pseudonymous, event-level data: which screens you open (e.g. weather, traffic dashboard, favourites), interaction events such as community-message-submitted (with the detected language only, never the message content), reaction-tapped (with the reaction type only), App Store rating prompt shown, and engagement events. The Firebase <strong>App Instance ID</strong> and Apple's <strong>IDFV</strong> are automatically collected by the Firebase SDK.</td></tr>
 <tr><th scope="row">Why</th><td>To understand which features are used and where the App needs improvement.</td></tr>
-<tr><th scope="row">What is <em>not</em> collected</th><td>Your name, email, phone, location, search queries, message content, or stop codes you view.</td></tr>
+<tr><th scope="row">What is <em>not</em> collected</th><td>Your name, email, phone, location, search queries, or message content. Stop codes are not collected when you view a stop; an event carries one only when you set an Alight Reminder, track a bus arrival, or open Look Around at that stop.</td></tr>
 <tr><th scope="row">Service</th><td>Firebase Analytics (Google LLC).</td></tr>
 <tr><th scope="row">Retention</th><td>14 months (the maximum we configure in the Firebase console).</td></tr>
 </tbody>
@@ -643,7 +643,7 @@ footer.foot a:hover .arrow{transform:translateX(3px);}
 <h3><span class="sub">1.9</span>What we do <strong>not</strong> collect</h3>
 <ul>
 <li>Your name, email address, phone number, photos, contacts, microphone, or health data. (The bus stop scanner uses the camera live on your device without capturing or storing anything; see §1.11.)</li>
-<li>Your location while the App and widget are not in use (the only exception is during an active Alight Reminder, and even then your location stays on your device; see §1.1).</li>
+<li>Your location while the App and widget are not in use (the only exceptions are an active Alight Reminder and a trip you started; see §1.1 and §1.14).</li>
 <li>Your searches for bus stops and services by name, code, or service number. These are processed locally on your device against bus-stop and bus-service data already on the device. (Place searches and postal-code searches are the exceptions; see §1.10.)</li>
 <li>Browsing or usage data from other apps. We do not use the App Tracking Transparency (ATT) tracking permission.</li>
 <li>Any payment information. Bustro is free and contains no in-app purchases or advertising.</li>
@@ -693,6 +693,18 @@ footer.foot a:hover .arrow{transform:translateX(3px);}
 <tr><th scope="row">Control</th><td>Menu → Scheduled Tracking: switch a schedule off, or swipe to delete it. Turning off Live Activities for Bustro in iOS Settings stops schedules from starting.</td></tr>
 </tbody>
 </table>
+
+<h3><span class="sub">1.14</span>Directions and trips</h3>
+<table class="defs">
+<tbody>
+<tr><th scope="row">What</th><td>When you ask for Directions, your current location (the start), the place you chose (the end) and the departure time are sent to our server (a Firebase Cloud Function in Singapore) together with your device identifier (§1.2) and a Firebase App Check token. Our server forwards only the start, the end and the search settings to <strong>OneMap</strong>, never your device identifier. The App also works out routes on your device, which sends nothing. While a trip runs, the start and end of a walk may be sent the same way, to find its walking path or to check the one found on your device.</td></tr>
+<tr><th scope="row">On your device</th><td>While a trip runs, the App uses your location to follow your progress. If the trip includes a train, it also uses motion data (movement and step count) to keep up when GPS is weak underground. Motion data and your progress never leave your device, and the trip's Live Activity is updated on your device without our server.</td></tr>
+<tr><th scope="row">Why</th><td>To find bus and train routes, guide you along the one you start, and alert you before you get off. Device identifier: to limit each device to a fair number of route searches per hour. App Check token: to confirm the request comes from the genuine Bustro app.</td></tr>
+<tr><th scope="row">When</th><td>Only when you ask for Directions, look for a new route, or run a trip.</td></tr>
+<tr><th scope="row">Storage</th><td>We do not keep your routes or trips in our database. For the hourly limit we store a counter in Firebase Firestore keyed to your device identifier and the hour. Our server's request logs, kept by Google Cloud Logging, may include the start and end points for a limited period (§5) and are used only to operate the service and prevent abuse. OneMap's own privacy practices apply to the searches it receives. The trip you are running is stored on your device only.</td></tr>
+<tr><th scope="row">Control</th><td>Not using Directions means none of this is sent. End Trip stops following your location. Location and motion access can be changed at any time in iOS Settings.</td></tr>
+</tbody>
+</table>
 </section>
 
 <section class="s" id="s2">
@@ -709,6 +721,7 @@ footer.foot a:hover .arrow{transform:translateX(3px);}
 <li>Show you the Bustro video tutorials, played from YouTube (§1.12);</li>
 <li>Run the Alight Reminders and arrival trackers you start, including pushing live countdown updates and alerts to your Lock Screen (§1.6);</li>
 <li>Start the arrival trackers you schedule at the time you chose (§1.13);</li>
+<li>Find bus and train routes to the place you choose and guide you along a trip you start (§1.14);</li>
 <li>Save your favourites and journeys and sync them across your Apple devices via iCloud;</li>
 <li>Display, moderate, edit, and delete Commute Feed content you submit;</li>
 <li>Deliver traffic-alert and Commute Feed notification pushes you have opted in to;</li>
@@ -731,8 +744,8 @@ footer.foot a:hover .arrow{transform:translateX(3px);}
 <tr><td>Firebase Analytics</td><td>Google LLC</td><td>App Instance ID, event names, device model, OS version</td><td>Usage analytics</td><td>US / EU</td></tr>
 <tr><td>Firebase Crashlytics</td><td>Google LLC</td><td>App Instance ID, crash logs, device model, OS version</td><td>Diagnostics</td><td>US / EU</td></tr>
 <tr><td>Firebase Cloud Messaging</td><td>Google LLC</td><td>APNs token, FCM token, device identifier, subscription list</td><td>Push delivery</td><td>US / EU</td></tr>
-<tr><td>Firebase Firestore</td><td>Google LLC</td><td>Commute Feed post text, URLs, reactions, device identifier, FCM token, subscriptions and notification preferences, Live Activity push tokens with the tracked stop and service (§1.6), Track Arrival schedules and the push-to-start token (§1.13), hourly place-search counters keyed to the device identifier (§1.10)</td><td>UGC storage, push routing, Live Activity updates and scheduled starts, place-search limits</td><td>Singapore (asia-southeast1)</td></tr>
-<tr><td>Firebase Cloud Functions</td><td>Google LLC</td><td>Place search text, device identifier, App Check token (§1.10)</td><td>Forward place searches to OneMap and apply per-device limits</td><td>Singapore (asia-southeast1)</td></tr>
+<tr><td>Firebase Firestore</td><td>Google LLC</td><td>Commute Feed post text, URLs, reactions, device identifier, FCM token, subscriptions and notification preferences, Live Activity push tokens with the tracked stop and service (§1.6), Track Arrival schedules and the push-to-start token (§1.13), hourly place-search and route-search counters keyed to the device identifier (§1.10, §1.14)</td><td>UGC storage, push routing, Live Activity updates and scheduled starts, place-search and route-search limits</td><td>Singapore (asia-southeast1)</td></tr>
+<tr><td>Firebase Cloud Functions</td><td>Google LLC</td><td>Place search text (§1.10); the start and end points of a route or walk, and the departure time (§1.14); device identifier; App Check token</td><td>Forward place and route searches to OneMap and apply per-device limits</td><td>Singapore (asia-southeast1)</td></tr>
 <tr><td>Firebase App Check</td><td>Google LLC, using Apple App Attest</td><td>An attestation that the request comes from the genuine Bustro app (no personal data)</td><td>Protect our server from abuse</td><td>US / EU</td></tr>
 <tr><td>Firebase Remote Config</td><td>Google LLC</td><td>App version, App Instance ID</td><td>Gate in-app &quot;update available&quot; prompt</td><td>US / EU</td></tr>
 <tr><td>Google Forms</td><td>Google LLC</td><td>Only if you choose <em>Report a Bug</em> or <em>Request a Feature</em>: the form is pre-filled with your app version, iOS version, and device model, plus whatever you type</td><td>Bug reports and feature requests</td><td>US / EU</td></tr>
@@ -740,18 +753,20 @@ footer.foot a:hover .arrow{transform:translateX(3px);}
 <tr><td>Apple iCloud / CloudKit</td><td>Apple Inc.</td><td>Favourites and pinned services</td><td>Sync across your Apple devices</td><td>Apple infrastructure</td></tr>
 <tr><td>Apple <code>LinkPresentation</code></td><td>Apple Inc. (your device contacts the linked site)</td><td>URL, your IP</td><td>Render link previews in Commute Feed posts</td><td>Direct from your device to the linked site</td></tr>
 <tr><td>Singapore LTA DataMall</td><td>Land Transport Authority of Singapore</td><td>Only an API key (no user data)</td><td>Real-time bus arrivals, stops, services, routes</td><td>Singapore</td></tr>
-<tr><td>BusRouter SG</td><td>data.busrouter.sg</td><td>Only an API key (no user data)</td><td>Bus route geometry</td><td>Singapore</td></tr>
+<tr><td>Firebase Hosting</td><td>Google LLC</td><td>Your IP address, as with any download (no user data)</td><td>Bus route, train line and walking path files, built from OpenStreetMap</td><td>Global CDN</td></tr>
 <tr><td>Singapore Government data.gov.sg</td><td>Government Technology Agency of Singapore</td><td>Only an API key (no user data)</td><td>Weather, rainfall, lightning, air quality, temperature. Fetched in bulk for all of Singapore; the relevant zone for your location is selected on your device</td><td>Singapore</td></tr>
-<tr><td>Apple Maps / Google Maps</td><td>Apple Inc. / Google LLC</td><td>Stop coordinates when you tap &quot;Get Directions&quot;</td><td>External directions</td><td>Per provider</td></tr>
+<tr><td>Apple Maps / Google Maps / Citymapper</td><td>Apple Inc. / Google LLC / Citymapper</td><td>Stop coordinates (and the stop's name, for Citymapper) when you choose a maps app under &quot;Walking Directions&quot;</td><td>External walking directions</td><td>Per provider</td></tr>
 <tr><td>YouTube Data API</td><td>Google LLC</td><td>Only an API key (no user data)</td><td>List the Bustro tutorial videos</td><td>US / EU</td></tr>
 <tr><td>YouTube embedded player</td><td>Google LLC (your device contacts YouTube)</td><td>Your IP address, plus any cookies YouTube sets, when you play a tutorial video</td><td>Play tutorial videos inside the App</td><td>Direct from your device to YouTube</td></tr>
-<tr><td>OneMap</td><td>Singapore Land Authority</td><td>The place search text you type, sent by our server (no device identifier or location)</td><td>Find places by name for Search</td><td>Singapore</td></tr>
+<tr><td>OneMap</td><td>Singapore Land Authority</td><td>Sent by our server, without your device identifier: the place search text you type (§1.10), and the start and end points of a route or walk with the departure time (§1.14)</td><td>Find places by name, and find routes and walking paths</td><td>Singapore</td></tr>
 <tr><td>Apple Maps (MapKit)</td><td>Apple Inc.</td><td>The place search text you type, sent from your device (Bustro adds no location or device identifier)</td><td>Find shops, food, attractions and hotels for Search</td><td>Per provider</td></tr>
-<tr><td>Apple <code>CLGeocoder</code></td><td>Apple Inc.</td><td>The postal code you type in Search</td><td>Resolve a postal code to a location for bus stop search</td><td>Apple infrastructure</td></tr>
+<tr><td>Apple Maps (walking route)</td><td>Apple Inc.</td><td>Your location and your boarding stop, while an Alight Reminder is waiting for the bus</td><td>Draw the walk to your boarding stop</td><td>Per provider</td></tr>
+<tr><td>Apple Look Around</td><td>Apple Inc.</td><td>The coordinates of the bus stop you open (not your location)</td><td>Check for and show street-level imagery of the stop</td><td>Per provider</td></tr>
+<tr><td>Apple <code>CLGeocoder</code></td><td>Apple Inc.</td><td>The postal code you type in Search; the point on the map you search around; your location, only when you appear to be outside Singapore</td><td>Resolve a postal code to a location, name the area you search, and check which country you are in</td><td>Apple infrastructure</td></tr>
 </tbody>
 </table>
 </div>
-<p><strong>Cross-border data transfers (PDPA §26).</strong> Firestore records (Commute Feed content, push-routing records, Live Activity tokens, Track Arrival schedules, and place-search counters) are stored, and our Cloud Functions run, in Google's <strong>asia-southeast1 (Singapore)</strong> region. Firebase Analytics, Crashlytics, Cloud Messaging, App Check, and Remote Config are processed by Google LLC on infrastructure that may be in the United States or European Union. Google's data-protection terms (<a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>) bind Google to provide a standard of protection comparable to what the PDPA requires; we rely on those terms for compliance with PDPA Section 26.</p>
+<p><strong>Cross-border data transfers (PDPA §26).</strong> Firestore records (Commute Feed content, push-routing records, Live Activity tokens, Track Arrival schedules, and place-search and route-search counters) are stored, and our Cloud Functions run, in Google's <strong>asia-southeast1 (Singapore)</strong> region. Firebase Analytics, Crashlytics, Cloud Messaging, App Check, and Remote Config are processed by Google LLC on infrastructure that may be in the United States or European Union. Google's data-protection terms (<a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>) bind Google to provide a standard of protection comparable to what the PDPA requires; we rely on those terms for compliance with PDPA Section 26.</p>
 <p>We do <strong>not</strong> sell, rent, or trade your information. We do not share data with advertisers, data brokers, or analytics providers other than those listed above.</p>
 <p>We may disclose information when required to do so by Singapore law, by a valid order of a Singapore court, or by a Singapore regulator or law-enforcement authority acting within its statutory powers (including the Personal Data Protection Commission, the Infocomm Media Development Authority, and the Singapore Police Force under the Criminal Procedure Code), or to protect the rights, property, or safety of users, the public, or us. Where the law permits, we will notify the affected user before disclosing their information.</p>
 </section>
@@ -763,7 +778,7 @@ footer.foot a:hover .arrow{transform:translateX(3px);}
 <tr><th>Data</th><th>Retention</th></tr>
 </thead>
 <tbody>
-<tr><td>Location</td><td>Not retained; processed in memory on your device only</td></tr>
+<tr><td>Location</td><td>Not kept in our database. Points sent for Directions may appear in server request logs (see below). A running trip is saved on your device only</td></tr>
 <tr><td>Device identifier</td><td>Until you reinstall the App, reset device identity (planned), or request deletion</td></tr>
 <tr><td>Favourites, pinned services &amp; saved journeys</td><td>Until you delete them, sign out of iCloud, or delete the App</td></tr>
 <tr><td>Alight Reminder Live Activity token</td><td>Deleted when the reminder ends; expires automatically after at most 4 hours</td></tr>
@@ -778,8 +793,8 @@ footer.foot a:hover .arrow{transform:translateX(3px);}
 <tr><td>Crashlytics records</td><td>90 days (Google default)</td></tr>
 <tr><td>Email correspondence with us</td><td>Up to 24 months for support and dispute-resolution purposes</td></tr>
 <tr><td>Search history</td><td>Until you clear it, remove an entry, or delete the App; capped at 10 entries each for Places, Stops, and Services</td></tr>
-<tr><td>Place-search counter</td><td>Expires about an hour after the hour it counts, then deleted automatically</td></tr>
-<tr><td>Server request logs (may include place search text)</td><td>Up to 30 days (Google Cloud Logging default)</td></tr>
+<tr><td>Place-search and route-search counters</td><td>Expires about an hour after the hour it counts, then deleted automatically</td></tr>
+<tr><td>Server request logs (may include place search text and the start and end points of route searches)</td><td>Up to 30 days (Google Cloud Logging default)</td></tr>
 </tbody>
 </table>
 </section>
@@ -837,12 +852,12 @@ footer.foot a:hover .arrow{transform:translateX(3px);}
 <header class="section-head"><span class="badge">§ 10</span><h2>Singapore Open Data Licence attribution</h2></header>
 <p>In accordance with the Singapore Open Data Licence v1.0:</p>
 <p class="attribution"><em>Contains information from the Singapore Government data.gov.sg APIs, made available under the Singapore Open Data Licence version 1.0.</em></p>
-<p>We also acknowledge <strong>Singapore LTA DataMall</strong> as the source of bus arrival, bus stop, and bus service information, and <strong>OneMap</strong> (Singapore Land Authority) as the source of place search results.</p>
+<p>We also acknowledge <strong>Singapore LTA DataMall</strong> as the source of bus arrival, bus stop, and bus service information, and <strong>OneMap</strong> (Singapore Land Authority) as the source of place search results and of routes and walking paths. Bus route, train line and walking path data is © OpenStreetMap contributors, available under the Open Database Licence (<a href="https://www.openstreetmap.org/copyright">https://www.openstreetmap.org/copyright</a>).</p>
 </section>
 
 <section class="s" id="s11">
 <header class="section-head"><span class="badge">§ 11</span><h2>Changes to this Policy</h2></header>
-<p>We may update this Policy. The &quot;Last updated&quot; date at the top reflects the most recent revision. <strong>Material changes</strong> will be highlighted in-app or via push notification at least 14 days before they take effect, except where an immediate change is required by law or to address a security issue. Continued use of the App after the effective date constitutes acceptance.</p>
+<p>We may update this Policy. The &quot;Last updated&quot; date at the top reflects the most recent revision. Changes that come with a new version of the App, such as a feature that uses data in a new way, apply to you once you install that version. <strong>Other material changes</strong> will be highlighted in-app or via push notification at least 14 days before they take effect, except where an immediate change is required by law or to address a security issue. Continued use of the App after a change takes effect constitutes acceptance.</p>
 </section>
 
 <section class="s" id="s12">
